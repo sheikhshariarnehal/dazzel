@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Store Locations | Dazzle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body data-page="shop">
+<header class="site" id="site-header"></header>
+<main>
+  <div class="wrap">
+    <nav class="crumb"><a href="/">Home</a><span class="sep">›</span><b>Shop</b></nav>
+    <h3 class="shop-title">Store Locations</h3>
+    <div class="shop-filters">
+      <div class="city-pills" id="city-pills"></div>
+      <label class="store-search"><span id="store-search-icon"></span><input id="store-search" type="text" placeholder="Search Store"></label>
+    </div>
+  </div>
+  <section class="nearby"><div class="wrap">
+    <h2>Nearby Your Location</h2>
+    <div class="store-grid" id="nearby-grid"></div>
+  </div></section>
+  <section class="loc-sec"><div class="wrap">
+    <h2 class="loc-head">Our Locations<span style="font-size:13px;color:#9aa1af;font-weight:500;margin-left:6px">(16 stores)</span></h2>
+    <div class="store-grid" id="store-grid"></div>
+    <p class="empty-msg" id="store-empty" style="display:none">No stores found for this search</p>
+  </div></section>
+</main>
+<div id="site-footer"></div>
+<nav class="bottomnav" id="bottomnav"></nav>
+<script src="/assets/data.js"></script>
+<script src="/assets/app.js"></script>
+<script src="/assets/pages.js"></script>
+</body>
+</html>
